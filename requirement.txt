@@ -1,0 +1,3 @@
+google-genai
+gradio
+pandas # Add pandas just in case, though not strictly needed here, good for completeness.
